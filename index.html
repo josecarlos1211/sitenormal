@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                margin: 20px;
+                 background-color: #b6e3ff;
+                text-align: center;
+            }
+            h1 {
+                color:aqua;
+            }
+            button {
+                background-color: #3acbf0;
+                color: white;
+                border: none;
+                padding: 10px 20px;
+                border-radius: 5px;
+                cursor: pointer;
+                box-shadow: 5px 5px #67d8f5;
+                transition: cubic-bezier(.33,1.19,.83,.67) 0.3s;
+            }
+            button:hover {
+                background-color: #67d8f5;
+                box-shadow: 10px 10px #3acbf0;
+            }
+            h1 {
+                text-shadow: 2px 2px #67d8f5;
+            }
+            #detalhes, #causas, #fabricacao {
+                display: none;
+            }
+        </style>
+        <title>Mudanças climáticas</title>
+    </head>
+    <body>
+        <img src="https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-png/dark/gemini-color.png" alt="Logo" width="50"></img>
+        <h1>Mudanças climáticas</h1>
+        <p>version 1.0</p>
+        <button id="detalhes-btn">mostrar detalhes</button>
+        <div id="detalhes" style="display: none;">
+            <h2>o que é mudança climática?</h2>
+            <p>As mudanças climáticas são transformações a longo prazo nos padrões de temperatura e clima.</p>
+            <button id="causas-btn">Causas</button>
+        </div>
+        <div id="causas" style="display: none;">
+            <h2>Geração de energia</h2>
+            <p>A geração de eletricidade e calor pela queima de combustíveis fósseis é responsável por uma boa parcela das emissões globais. A maior parte da eletricidade ainda é gerada pela queima de carvão, petróleo ou gás, o que produz dióxido de carbono e óxido nitroso, poderosos gases de efeito estufa que recobrem o planeta e retêm o calor do sol. No mundo todo, apenas cerca de um quarto da eletricidade é gerada por vento, sol e outros recursos renováveis que, ao contrário dos combustíveis fósseis, emitem pouco ou nenhum gás de efeito estufa ou poluentes do ar.</p>
+            <button id="fabricacao-btn">Fabricação de produtos</button>
+        </div>
+        <div id="fabricacao" style="display: none;">
+            <h2>Fabricação de produtos</h2>
+            <p>A manufatura e a indústria produzem emissões, principalmente pela queima de combustíveis fósseis para gerar energia para fabricar  cimento, ferro, aço, eletrônicos, plástico, roupas e outros produtos. A mineração e outros processos industriais também liberam gases, assim como a indústria da construção civil. Máquinas usadas no processo de fabricação muitas vezes funcionam com carvão, petróleo ou gás, e alguns materiais, como plástico, são fabricados com produtos químicos extraídos dos combustíveis fósseis. A indústria de manufatura é uma das maiores contribuintes para as emissões de gases do efeito estufa no mundo. </p>
+            <h2>mais em breve</h2>
+        </div>
+        <script>
+            document.getElementById('detalhes-btn').addEventListener('click', function() {
+                const bloco = document.getElementById('detalhes');
+                if (bloco.style.display === "none") {
+                    bloco.style.display = "block";
+                } else {
+                    bloco.style.display = "none";
+                }
+            });
+            document.getElementById('causas-btn').addEventListener('click', function() {
+                const bloco = document.getElementById('causas');
+                if (bloco.style.display === "none") {
+                    bloco.style.display = "block";
+                } else {
+                    bloco.style.display = "none";
+                }
+            });
+            document.getElementById('fabricacao-btn').addEventListener('click', function() {
+                const bloco = document.getElementById('fabricacao');
+                if (bloco.style.display === "none") {
+                    bloco.style.display = "block";
+                } else {
+                    bloco.style.display = "none";
+                }
+            });
+        </script>
+    </body>
+</html>
