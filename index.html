@@ -6,8 +6,13 @@
             body {
                 font-family: Arial, sans-serif;
                 margin: 20px;
-                 background-color: #b6e3ff;
                 text-align: center;
+                background-image: url("https://i.ytimg.com/vi/frjtBcNI6dI/maxresdefault.jpg");
+                background-size: cover;
+                background-position: center;
+                background-repeat: no-repeat;
+                background-attachment: fixed;
+                transition: all 0.5s ease-in-out;
             }
             h1 {
                 color:aqua;
@@ -30,54 +35,105 @@
                 text-shadow: 2px 2px #67d8f5;
             }
             #detalhes, #causas, #fabricacao {
-                display: none;
+                opacity: 0;
+                transition: opacity 0.5s ease-in-out;
+                margin: 30px;
+                padding: 20px;
+            }
+            p {
+                color:rgb(2, 125, 125);
+                text-shadow: 2px 2px #67d8f5;
+            }
+            h2 {
+                color:rgb(2, 125, 125);
+                text-shadow: 2px 2px #67d8f5;
+            }
+            #musica {
+                position: fixed;
+                bottom: 20px;
+                right: 20px;
+                margin-top: 20px;
+            }
+            #button-container {
+                width: 50px;
+                height: 50px;
+                background-color: #3acbf0;
+                border-radius: 50%;
+                box-shadow: 0px 0px 10px 5px #67d8f5;
+                margin: 20px auto;
+                transition: ease-in-out 0.3s transform;
+            }
+            #button-container:hover {
+                transform: scale(1.2);
+            }
+            iframe {
+                border-radius: 10px;
+                box-shadow: 0px 0px 10px 5px #67d8f5;
+            }
+            img {
+                border-radius: 10px;
+                box-shadow: 0px 0px 10px 5px #67d8f5;
             }
         </style>
         <title>Mudanças climáticas</title>
     </head>
     <body>
-        <img src="https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-png/dark/gemini-color.png" alt="Logo" width="50"></img>
         <h1>Mudanças climáticas</h1>
-        <p>version 1.0</p>
+        <p>Version 1.1</p>
+        <p>Tema do site: oceano</p>
         <button id="detalhes-btn">mostrar detalhes</button>
-        <div id="detalhes" style="display: none;">
+        <div id="detalhes">
             <h2>o que é mudança climática?</h2>
             <p>As mudanças climáticas são transformações a longo prazo nos padrões de temperatura e clima.</p>
             <button id="causas-btn">Causas</button>
         </div>
-        <div id="causas" style="display: none;">
+        <div id="causas">
             <h2>Geração de energia</h2>
             <p>A geração de eletricidade e calor pela queima de combustíveis fósseis é responsável por uma boa parcela das emissões globais. A maior parte da eletricidade ainda é gerada pela queima de carvão, petróleo ou gás, o que produz dióxido de carbono e óxido nitroso, poderosos gases de efeito estufa que recobrem o planeta e retêm o calor do sol. No mundo todo, apenas cerca de um quarto da eletricidade é gerada por vento, sol e outros recursos renováveis que, ao contrário dos combustíveis fósseis, emitem pouco ou nenhum gás de efeito estufa ou poluentes do ar.</p>
             <button id="fabricacao-btn">Fabricação de produtos</button>
         </div>
-        <div id="fabricacao" style="display: none;">
+        <div id="fabricacao">
             <h2>Fabricação de produtos</h2>
             <p>A manufatura e a indústria produzem emissões, principalmente pela queima de combustíveis fósseis para gerar energia para fabricar  cimento, ferro, aço, eletrônicos, plástico, roupas e outros produtos. A mineração e outros processos industriais também liberam gases, assim como a indústria da construção civil. Máquinas usadas no processo de fabricação muitas vezes funcionam com carvão, petróleo ou gás, e alguns materiais, como plástico, são fabricados com produtos químicos extraídos dos combustíveis fósseis. A indústria de manufatura é uma das maiores contribuintes para as emissões de gases do efeito estufa no mundo. </p>
             <h2>mais em breve</h2>
         </div>
+        <p>Espero que você goste da música! E do Site de Mudanças Climáticas!</p>
+        <div id="musica">
+            <button id="trocar-fundo">Trocar Fundo</button>
+            <img src="/tenor (1).gif" alt="gif" width="50" height="50">
+            <iframe width="300" height="169" src="https://www.youtube.com/embed/xBlK83dunZc?si=wLQYkCfTdKg4wYAi" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
         <script>
             document.getElementById('detalhes-btn').addEventListener('click', function() {
                 const bloco = document.getElementById('detalhes');
-                if (bloco.style.display === "none") {
-                    bloco.style.display = "block";
+                if (bloco.style.opacity === "0") {
+                    bloco.style.opacity = "1";
                 } else {
-                    bloco.style.display = "none";
+                    bloco.style.opacity = "0";
                 }
             });
             document.getElementById('causas-btn').addEventListener('click', function() {
                 const bloco = document.getElementById('causas');
-                if (bloco.style.display === "none") {
-                    bloco.style.display = "block";
+                if (bloco.style.opacity === "0") {
+                    bloco.style.opacity = "1";
                 } else {
-                    bloco.style.display = "none";
+                    bloco.style.opacity = "0";
                 }
             });
             document.getElementById('fabricacao-btn').addEventListener('click', function() {
                 const bloco = document.getElementById('fabricacao');
-                if (bloco.style.display === "none") {
-                    bloco.style.display = "block";
+                if (bloco.style.opacity === "0") {
+                    bloco.style.opacity = "1";
                 } else {
-                    bloco.style.display = "none";
+                    bloco.style.opacity = "0";
+                }
+            });
+            document.getElementById('trocar-fundo').addEventListener('click', function() {
+                const body = document.body;
+                if (body.style.backgroundImage.includes("frjtBcNI6dI")) {
+                    body.style.backgroundImage = "url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e')";
+                } else {
+                    body.style.backgroundImage = "url('https://i.ytimg.com/vi/frjtBcNI6dI/maxresdefault.jpg')";
                 }
             });
         </script>
